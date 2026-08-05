@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AlgoVault</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="container">
+
+        <h1>AlgoVault</h1>
+        <p>DSA Record Management System</p>
+
+        <div class="card">
+
+            <input type="text" id="problem" placeholder="Problem Name">
+
+            <input type="text" id="difficulty" placeholder="Difficulty">
+
+            <input type="text" id="topic" placeholder="Topic">
+
+            <button onclick="addRecord()">Add Record</button>
+
+        </div>
+
+        <div class="card">
+
+            <h2>Saved Records</h2>
+
+            <div id="records">
+
+                <p>No Records Found</p>
+
+            </div>
+
+        </div>
+
+    </div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AlgoVault</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+
+    <header>
+        <h1>📘 AlgoVault</h1>
+        <p>DSA Record Management System</p>
+    </header>
+
+    <div class="stats">
+        <div class="box">
+            <h2 id="count">0</h2>
+            <span>Total Records</span>
+        </div>
+
+        <div class="box">
+            <h2>DSA</h2>
+            <span>Project</span>
+        </div>
+
+        <div class="box">
+            <h2>2026</h2>
+            <span>Version</span>
+        </div>
+    </div>
+
+    <div class="card">
+
+        <h2>Add New Record</h2>
+
+        <input
+        type="text"
+        id="problem"
+        placeholder="Problem Name">
+
+        <select id="difficulty">
+
+            <option>Easy</option>
+            <option>Medium</option>
+            <option>Hard</option>
+
+        </select>
+
+        <select id="topic">
+
+            <option>Array</option>
+            <option>String</option>
+            <option>Linked List</option>
+            <option>Stack</option>
+            <option>Queue</option>
+            <option>Tree</option>
+            <option>Graph</option>
+            <option>Sorting</option>
+
+        </select>
+
+        <button onclick="addRecord()">
+            ➕ Add Record
+        </button>
+
+    </div>
+
+    <div class="card">
+
+        <h2>Search Record</h2>
+
+        <input
+        type="text"
+        id="search"
+        placeholder="Search Problem">
+
+        <button onclick="searchRecord()">
+            🔍 Search
+        </button>
+
+    </div>
+
+    <div class="card">
+
+        <button onclick="undoDelete()">
+            ↩ Undo Delete
+        </button>
+
+    </div>
+
+    <div class="card">
+
+        <h2>Saved Records</h2>
+
+        <div id="records">
+
+            <p>No Records Found</p>
+
+        </div>
+
+    </div>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
